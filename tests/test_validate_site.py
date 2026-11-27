@@ -306,6 +306,7 @@ class PublicationBoundaryTests(unittest.TestCase):
             'education/flu-vaccine-story.html', 'education/melena-story.html', 'assets/images/melena-clinic.webp', 'education/cancer-prevention-story.html', 'assets/images/cancer-prevention-clinic.webp',
             'index.html', '.nojekyll', 'education/index.html', 'education/ldl-pomelo-story.html',
             'assets/site.css', 'assets/site.js', 'assets/images/ldl-pomelo-canva.jpg',
+            'assets/images/lung-tool-overview.webp',
             'assets/images/portrait.png', 'assets/images/background-portrait.png',
             'assets/images/line-qr.png', 'assets/images/talk-2025-11-23.jpg',
             'assets/images/talk-2026-03-22-1.jpg', 'assets/images/talk-2026-03-22-2.png',

@@ -157,6 +157,35 @@ h2 { margin-bottom: 1rem; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.35
   .inhaler-invite-card { grid-template-columns: 1fr; gap: 1.5rem; }
   .inhaler-invite-visual { grid-row: 1; }
 }
+.lung-tool-invite { background: linear-gradient(145deg, #f6fbfb, #e8f4f5); }
+.lung-tool-card {
+  overflow: hidden;
+  border: 1px solid #c9e1e6;
+  border-radius: 1.4rem;
+  background: #e8f6fa;
+  box-shadow: var(--shadow);
+}
+.lung-tool-art { width: 100%; height: auto; }
+.lung-tool-copy {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  margin-top: -1%;
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  background: linear-gradient(180deg, rgba(242,251,251,.87), #f7fbfa 1.6rem);
+}
+.lung-tool-copy h2 { margin-bottom: .6rem; font-size: clamp(1.5rem, 3vw, 2.3rem); }
+.lung-tool-copy p { max-width: 38rem; margin: 0; color: var(--ink-soft); }
+@media (min-width: 721px) and (max-width: 980px) {
+  .site-nav-home { min-width: 0; flex-wrap: wrap; justify-content: flex-end; row-gap: .3rem; }
+}
+@media (max-width: 720px) {
+  .site-nav-home { max-height: calc(100dvh - 68px); overflow-y: auto; }
+  .lung-tool-copy .button { width: 100%; }
+}
 .contact { padding: clamp(4.75rem,8vw,7rem) 0; background: var(--ink); color: #fff; }
 .contact .eyebrow { color: var(--mint); }.contact h2 { margin-bottom: 1.2rem; }.contact p:not(.eyebrow):not(.line-id) { max-width: 33rem; color: #c4d4d4; }
 .contact-grid { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4rem; }.contact .button-primary { background: var(--mint); color: var(--ink); }.contact .button-primary:hover { background: #fff; }
