@@ -37,8 +37,8 @@
 - 地址：臺南市中西區赤崁里成功路219號1至3樓
 - 電話：[06-2215289](tel:+88662215289)
 - Google 地圖：<https://maps.app.goo.gl/L5pGWgFMGXgheZHG8>
-- 官方 LINE：<https://lin.ee/Q2s1RMM>
-- LINE ID：`@721fzsoc`
+- 官方 LINE：<https://lin.ee/tshBxlR>
+- LINE ID：`@595uqicz`
 
 實際門診時段與預約方式，請以各診所官方 LINE 或電話說明為準。
 

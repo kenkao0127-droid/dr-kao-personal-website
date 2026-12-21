@@ -37,7 +37,7 @@ class PublicationBoundaryTests(unittest.TestCase):
         links = [
             'https://lin.ee/Wjt5Hny', 'https://www.youtube.com/@kenkao0127',
             'https://maps.app.goo.gl/tgkNG9uiXQB17oSY9', 'https://lin.ee/j3BF0Tz',
-            'https://maps.app.goo.gl/L5pGWgFMGXgheZHG8', 'https://lin.ee/Q2s1RMM',
+            'https://maps.app.goo.gl/L5pGWgFMGXgheZHG8', 'https://lin.ee/tshBxlR',
             'tel:+8866' + '3039028', 'tel:+8866' + '2215289',
         ]
         self.html = '<link rel="stylesheet" href="assets/site.css">'
