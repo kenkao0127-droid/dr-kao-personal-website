@@ -187,7 +187,7 @@ def validate():
     }
     require(expected.issubset({a['href'] for a in p.anchors}), 'Missing confirmed contact links')
     require(len(p.talks) == 8 and len(set(p.talks)) == 8, 'Expected eight distinct talk photos')
-    promo_images = {'assets/inhaler/inhaler-welcome-v2.webp', 'assets/images/lung-tool-overview.webp'}
+    promo_images = {'assets/inhaler/inhaler-welcome-v2.webp', 'assets/images/lung-tool-overview.webp', 'assets/images/basal-insulin-clinic.webp'}
     require(len(set(p.images) - promo_images) == 11, 'Expected two portraits, eight talks, and one QR code')
     background = re.search(r'<section[^>]+id="background".*?</section>', html, re.S).group()
     beyond = re.search(r'<section[^>]+id="beyond".*?</section>', html, re.S).group()

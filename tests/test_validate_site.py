@@ -307,6 +307,7 @@ class PublicationBoundaryTests(unittest.TestCase):
             'index.html', '.nojekyll', 'education/index.html', 'education/ldl-pomelo-story.html',
             'assets/site.css', 'assets/site.js', 'assets/images/ldl-pomelo-canva.jpg',
             'assets/images/lung-tool-overview.webp',
+            'assets/images/basal-insulin-clinic.webp',
             'assets/images/portrait.png', 'assets/images/background-portrait.png',
             'assets/images/line-qr.png', 'assets/images/talk-2025-11-23.jpg',
             'assets/images/talk-2026-03-22-1.jpg', 'assets/images/talk-2026-03-22-2.png',
@@ -440,6 +441,9 @@ class PublicationBoundaryTests(unittest.TestCase):
         self.assertNotIn('<textarea', lowered)
         index = (project / 'index.html').read_text(encoding='utf-8')
         self.assertIn('href="education/"', index)
+        self.assertIn('href="https://kenkao0127-droid.github.io/chengmei-basal-insulin-guide/"', index)
+        self.assertEqual(index.count('href="https://kenkao0127-droid.github.io/chengmei-basal-insulin-guide/"'), 2)
+        self.assertIn('assets/images/basal-insulin-clinic.webp', index)
         story = (project / 'education/ldl-pomelo-story.html').read_text(encoding='utf-8')
         self.assertIn('href="./"', story)
         self.assertIn('href="../"', story)
